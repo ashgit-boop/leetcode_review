@@ -12,12 +12,14 @@
 class Solution:
     def firstUniqChar(self, s: str) -> int:
 
+        #visited = []ではなくseenにしたほうがニュアンスが合致する
         visited = []
 
         # len(s)==1の時はforに入らない
         if len(s) == 1:
              return 0
 
+        # 書くならhead_indexでフルスペルで書く。left,rightもある
         for head_idx in range(len(s)-1):
 
             if s[head_idx] in visited:
