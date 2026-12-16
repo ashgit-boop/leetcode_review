@@ -87,3 +87,24 @@ impl Solution {
 - またstack.pop()がOption<**T**>を取るとは知らなかったので学びになった。
 
 ## Step4 (レビュー後)
+
+```python
+# レビュー後のコード
+class Solution:
+    def isValid(self, s: str) -> bool:
+        open_brackets = [] # データ構造の名前を書くよりは、中に何が入っているかが分かるようにした方がいい。
+        parentheses = {'{': '}', '[': ']', '(': ')' }
+
+        for c in s: # s_indexにしていたどs[s_index]という形でしか使わないからcでいいじゃんということで
+            if c in parentheses:
+                open_brackets.append(c)
+                continue
+            else: # elifにしていたが（今回の問題設定上括弧以外はないけれど）括弧じゃないものが出てきたときの動きは別で考える。(最初のほうにfor文判定やればいいけど今回はまあいいやということで。)
+                if not open_brackets:
+                    return False
+                if c == parentheses[open_brackets.pop()]:
+                    continue
+                return False
+        return len(open_brackets) == 0
+
+```
