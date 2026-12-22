@@ -2,7 +2,7 @@
 
 ## Step1 自分でとりあえず頑張る
 
-- この前やった703.Kth_Largest_Element_in_a_Stream(https://github.com/ashgit-boop/leetcode_review/pull/6)で知ったbisectが使えそうだと思った。
+- この前やった703.Kth_Largest_Element_in_a_Stream(https://github.com/ashgit-boop/leetcode_review/pull/6) で知ったbisectが使えそうだと思った。
 
 - ３行。(時間計算量O(N)、空間計算量O(1))
 
